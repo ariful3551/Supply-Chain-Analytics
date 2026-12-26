@@ -16,6 +16,8 @@ dataset/processed/*
 
 # Trained Models
 models/*
+!models/
+!models/01_late_delivery_prediction.ipynb
 
 # Environment Variables
 .env
