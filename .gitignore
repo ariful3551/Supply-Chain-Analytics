@@ -18,6 +18,8 @@ dataset/processed/*
 models/*
 !models/
 !models/01_late_delivery_prediction.ipynb
+!models/figures/
+!models/figures/*.png
 
 # Environment Variables
 .env
